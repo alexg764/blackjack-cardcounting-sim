@@ -1,0 +1,14 @@
+C:\Users\alexg\source\repos\countinex_console\countinex_console\bin\Debug\net8.0\countinex_console.exe
+C:\Users\alexg\source\repos\countinex_console\countinex_console\bin\Debug\net8.0\countinex_console.deps.json
+C:\Users\alexg\source\repos\countinex_console\countinex_console\bin\Debug\net8.0\countinex_console.runtimeconfig.json
+C:\Users\alexg\source\repos\countinex_console\countinex_console\bin\Debug\net8.0\countinex_console.dll
+C:\Users\alexg\source\repos\countinex_console\countinex_console\bin\Debug\net8.0\countinex_console.pdb
+C:\Users\alexg\source\repos\countinex_console\countinex_console\obj\Debug\net8.0\countinex_console.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alexg\source\repos\countinex_console\countinex_console\obj\Debug\net8.0\countinex_console.AssemblyInfoInputs.cache
+C:\Users\alexg\source\repos\countinex_console\countinex_console\obj\Debug\net8.0\countinex_console.AssemblyInfo.cs
+C:\Users\alexg\source\repos\countinex_console\countinex_console\obj\Debug\net8.0\countinex_console.csproj.CoreCompileInputs.cache
+C:\Users\alexg\source\repos\countinex_console\countinex_console\obj\Debug\net8.0\countinex_console.dll
+C:\Users\alexg\source\repos\countinex_console\countinex_console\obj\Debug\net8.0\refint\countinex_console.dll
+C:\Users\alexg\source\repos\countinex_console\countinex_console\obj\Debug\net8.0\countinex_console.pdb
+C:\Users\alexg\source\repos\countinex_console\countinex_console\obj\Debug\net8.0\countinex_console.genruntimeconfig.cache
+C:\Users\alexg\source\repos\countinex_console\countinex_console\obj\Debug\net8.0\ref\countinex_console.dll
